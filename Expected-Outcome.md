@@ -1,0 +1,1 @@
+If everything is ok, a post will be made to Thingspeak each minute.
