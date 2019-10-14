@@ -1,6 +1,6 @@
 # Protoboard Wiring
 
-![Protoboard View](https://imgur.com/zKg8dea)
+![Protoboard View](https://i.imgur.com/zKg8dea.jpg)
 
 ## Arduino
 * A0--Signal Pin DHT22
