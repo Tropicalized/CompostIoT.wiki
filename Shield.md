@@ -11,3 +11,5 @@ To avoid excesive cables and in order to keep the prototyping abilities of the A
 I will leave the link to the design in OSHPark in case you want to order the CompostIoT Arduino Shield.
 
 https://oshpark.com/shared_projects/H3ky4jDh
+
+![OSH Park PCB](https://i.imgur.com/Zugez4K.jpg)
